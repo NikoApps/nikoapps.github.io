@@ -11,7 +11,7 @@ export async function GET(context: APIContext) {
 
   const text = `# Niko
 
-> Simple, free Android apps that anyone can use, made for people who can't read, older people and disabled people. Each app does one job, speaks out loud in the phone's own voice and works offline. No ads, no tracking, no accounts, no internet permission.
+> Simple, free Android apps that anyone can use, made first for people who can't read, older people and disabled people, and simple enough for everyone. Each app does one job, speaks out loud in the phone's own voice and works offline. No ads, no tracking, no accounts, no internet permission.
 
 Niko is a one-person side project made in Nepal. Apps are installed from GitHub releases for now. Google Play and F-Droid are planned for later. Every app is open source under GPLv3 when released.
 
